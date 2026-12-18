@@ -1,0 +1,119 @@
+:root {
+  color: #132f28;
+  background: #f2f5ed;
+  font: 1rem / 1.55 system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+body {
+  margin: 0;
+}
+
+.lab {
+  width: min(34rem, calc(100% - 2rem));
+  margin: clamp(2rem, 9vh, 6rem) auto;
+}
+
+.lab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.25rem;
+  font-weight: 650;
+}
+
+a {
+  color: #175b49;
+  text-underline-offset: 0.22em;
+}
+
+.panel {
+  padding: clamp(1.5rem, 7vw, 3.5rem);
+  background: #fffefa;
+  border: 1px solid #d5dfd2;
+  border-radius: 1.25rem;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.55rem;
+  color: #4a6057;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 100%;
+  background: #8d7a54;
+}
+
+.status[data-signed-in="true"]::before {
+  background: #268052;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.75rem, 8vw, 4.5rem);
+  line-height: 1.04;
+  font-weight: 400;
+  letter-spacing: -0.055em;
+}
+
+.description,
+.profile {
+  margin: 1.2rem 0 1.8rem;
+}
+
+.profile {
+  display: grid;
+  gap: 0.15rem;
+  overflow-wrap: anywhere;
+}
+
+.profile span,
+.footnote {
+  color: #465d55;
+}
+
+.sso-button {
+  min-height: 2.75rem;
+  padding: 0.65rem 1.1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #195846;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.sso-button:hover:not(:disabled) {
+  background: #114132;
+}
+
+.sso-button:disabled {
+  opacity: 0.68;
+  cursor: wait;
+}
+
+:focus-visible {
+  outline: 2px solid #176d54;
+  outline-offset: 4px;
+}
+
+.panel [role="alert"] {
+  color: #872b1c;
+}
+
+.footnote {
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
